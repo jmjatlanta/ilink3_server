@@ -118,3 +118,7 @@ One line per violation, appended to the file given by `--log` and echoed to stde
   Terminate codes (13 InvalidUUID, 25 Other, …) for them.
 * This is a protocol test tool, not a matching engine: orders are acknowledged/filled according to the
   scenario, there is no order book, market data, or risk logic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
